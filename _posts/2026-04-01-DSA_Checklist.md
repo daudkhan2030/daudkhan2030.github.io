@@ -3,7 +3,8 @@ title: "DSA Checklist from GeeksforGeeks"
 date: 2026-04-01
 layout: single
 categories:
-  - engineering
+  - algorithms
+permalink: /engineering/2026/04/01/DSA_Checklist.html
 ---
 
 | **Topics** | **Concept** | **Understood** | **Leetcode Solved in this** | **Revision Date** | Others | Notes |

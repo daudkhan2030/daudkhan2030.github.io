@@ -3,7 +3,8 @@ title: "👀Understanding a Large-Scale SMT Embedded System: RTOS Tasks, State M
 date: 2026-07-01
 layout: single
 categories:
-  - engineering
+  - systems
+permalink: /engineering/2026/07/01/Large-Scale_SMT_Embedded_System.html
 ---
 # Understanding a Large-Scale SMT Embedded System: RTOS Tasks, State Machines, Events, and Coordinators
 

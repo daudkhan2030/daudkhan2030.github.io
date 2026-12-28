@@ -3,7 +3,8 @@ title: "🌸 Grid, Matrix, Graph, BFS, Jupyter Notebook, JSON"
 date: 2026-06-03
 layout: single
 categories:
-    - notes
+    - algorithms
+permalink: /notes/2026/06/03/Grid_Matrix_Graph_BFS_Jupyter_Notebook_JSON.html
 ---
 # Grid, Matrix, Graph, BFS, Jupyter Notebook, JSON — Personal Notes
 

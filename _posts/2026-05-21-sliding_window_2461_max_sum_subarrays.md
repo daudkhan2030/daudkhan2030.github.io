@@ -3,7 +3,8 @@ title: "🌸 LeetCode Problem 2461: Frequency Map & Distinct Count - Sliding Win
 date: 2026-05-21
 layout: single
 categories:
-  - engineering
+  - algorithms
+permalink: /engineering/2026/05/21/sliding_window_2461_max_sum_subarrays.html
 ---
 
 # 🌸 Sliding Window Pattern বুঝার একটা সুন্দর Example

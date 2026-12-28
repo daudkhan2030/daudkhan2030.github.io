@@ -3,7 +3,8 @@ title: "🌸 LeetCode Problem 200: Number of Islands - A Deep Dive into DFS"
 date: 2026-06-09
 layout: single
 categories:
-  - engineering
+  - algorithms
+permalink: /engineering/2026/06/09/200_Number_of_Islands.html
 ---
 
 এই প্রজেক্টটিতে আমি LeetCode-এর জনপ্রিয় প্রবলেম "Number of Islands" সমাধান করেছি DFS (Depth-First Search) অ্যালগরিদম ব্যবহার করে। নিচে আমার কোড এবং এর পেছনের লজিক বিস্তারিত আলোচনা করা হলো।

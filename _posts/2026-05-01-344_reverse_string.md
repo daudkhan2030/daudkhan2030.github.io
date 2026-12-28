@@ -3,7 +3,8 @@ title: "🌸 LeetCode Problem 344: Reverse String — Index Swapping O(1) "
 date: 2026-05-01
 layout: single
 categories:
-  - engineering
+  - algorithms
+permalink: /engineering/2026/05/01/344_reverse_string.html
 ---
 
 🔍 **LeetCode Problem 344: Reverse String — Index Swapping**

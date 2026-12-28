@@ -3,7 +3,8 @@ title: "🌸 C++ Memory Layout: Stack, Heap, Static, Global এবং Object Lif
 date: 2026-06-03
 layout: single
 categories:
-    - notes
+    - engineering
+permalink: /notes/2026/06/03/CPP_Memory_Layout_Stack_Heap_Static_Global_Object_Lifetime.html
 ---
 # C++ Memory Layout: Stack, Heap, Static, Global এবং Object Lifetime
 

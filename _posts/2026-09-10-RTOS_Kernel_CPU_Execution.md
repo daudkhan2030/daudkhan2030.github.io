@@ -3,7 +3,8 @@ title: "⚙️ Understanding RTOS Kernel & CPU Execution 🧠"
 date: 2026-09-10
 layout: single
 categories:
-  - engineering
+  - systems
+permalink: /engineering/2026/09/10/RTOS_Kernel_CPU_Execution.html
 ---
 # ⚙️ Understanding RTOS Kernel & CPU Execution 🧠
 

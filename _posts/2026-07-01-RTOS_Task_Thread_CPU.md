@@ -3,7 +3,8 @@ title: "👀👛👛 RTOS Task, Thread, CPU এবং SMT Machine System — এ
 date: 2026-07-01
 layout: single
 categories:
-  - engineering
+  - systems
+permalink: /engineering/2026/07/01/RTOS_Task_Thread_CPU.html
 ---
 # RTOS Task, Thread, CPU এবং SMT Machine System — একটি Practical Mental Model
 

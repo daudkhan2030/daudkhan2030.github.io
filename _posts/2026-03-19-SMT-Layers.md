@@ -3,7 +3,8 @@ title: "General SMT Architectural Layers"
 date: 2026-03-19
 layout: single
 categories:
-  - engineering
+  - systems
+permalink: /engineering/2026/03/19/SMT-Layers.html
 ---
 🏭 SMT Based সিস্টেমে কোন কোন Architectural Layer থাকে?
 

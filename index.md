@@ -19,5 +19,8 @@ Developing, integrating, and debugging C++ software for industrial equipment, an
 
 ## Explore
 - [Work / Experience](/cv/)
-- [Systems & Architecture](/systems/)
-- [Engineering](/engineering/)
+- [Robotics & Autonomous Driving](/robotics/)
+- [Systems](/systems/) — SMT equipment, RTOS, memory pools
+- [Programming](/engineering/) — C++
+- [Algorithms](/algorithms/) — LeetCode and data structures
+- [Notes / Learning Log](/notes/) — tools and AI setup

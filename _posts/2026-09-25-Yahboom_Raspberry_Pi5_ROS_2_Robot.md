@@ -3,9 +3,9 @@ title: "Yahboom Raspberry Pi 5 ROS 2 Robot"
 date: 2026-09-25
 layout: single
 categories: 
-  - engineering
+  - robotics
+permalink: /engineering/2026/09/25/Yahboom_Raspberry_Pi5_ROS_2_Robot.html
 tags:
-  - distributed-systems
   - ROS2
   - Raspberry Pi 5
 ---

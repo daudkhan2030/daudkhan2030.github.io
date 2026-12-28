@@ -14,6 +14,6 @@ Posts are focused on:
 Building scalable and reliable systems with a focus on efficiency and maintainability.
 
 ## Explore
-- Work / Experience → /cv/
-- Systems & Architecture → /systems/
-- Engineering → /engineering/
+- [Work / Experience](/cv/)
+- [Systems & Architecture](/systems/)
+- [Engineering](/engineering/)

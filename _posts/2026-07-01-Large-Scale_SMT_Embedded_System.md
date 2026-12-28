@@ -46,10 +46,10 @@ Inter-Module Communication
 
 ```text
 MCU Family:
-Renesas SH-4A
+32-bit MCU
 
 RTOS:
-ITRON 4.0 / PrKERNEL
+ITRON-based RTOS
 
 Execution Model:
 Preemptive RTOS

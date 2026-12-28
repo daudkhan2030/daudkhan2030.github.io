@@ -1,6 +1,6 @@
 ---
 layout: splash
-title: "Alice Bob"
+title: "Daud Khan"
 permalink: /
 author_profile: true
 ---

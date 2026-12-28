@@ -58,6 +58,7 @@ body{
   min-width:280px;
   box-sizing:border-box;
   overflow:visible;
+  height:auto;
 }
 
 .name{
@@ -289,17 +290,18 @@ body{
 <div class="sidebar glass">
 
 <div class="name">
-MD Daud<br>
-Ali Khan
+Khan Md<br>
+Daud Ali
 </div>
 
 <div class="role">
-Embedded Systems & Validation Engineer
+Software Development Engineer<br>
+(C++ / Robotics System Integration)
 </div>
 
 <div class="summary">
 
-Embedded Systems Engineer based in Japan with experience in RTOS-based industrial systems, simulation-driven debugging, runtime analysis, and integration testing using C/C++.
+Software Development Engineer based in Nagoya, Japan, with 4+ years of production C++ development experience on large-scale industrial manufacturing equipment software.
 
 </div>
 
@@ -311,15 +313,23 @@ Core Skills
 
 <span class="skill">C++</span>
 <span class="skill">C</span>
-<span class="skill">RTOS</span>
+<span class="skill">Object-Oriented Programming</span>
+<span class="skill">System Integration</span>
+<span class="skill">Unit Testing</span>
 <span class="skill">SILS</span>
-<span class="skill">System Validation</span>
 <span class="skill">Runtime Debugging</span>
-<span class="skill">Integration Testing</span>
-<span class="skill">Root Cause Analysis</span>
-<span class="skill">Middleware</span>
-<span class="skill">Visual Studio</span>
+<span class="skill">Trace Analysis</span>
+<span class="skill">Root-Cause Analysis</span>
+<span class="skill">Detailed Design</span>
+<span class="skill">Ubuntu Linux</span>
+<span class="skill">ROS 2</span>
+<span class="skill">micro-ROS</span>
+<span class="skill">Git / GitHub</span>
 <span class="skill">TortoiseSVN</span>
+<span class="skill">Visual Studio</span>
+<span class="skill">Redmine</span>
+<span class="skill">Deep Learning</span>
+<span class="skill">Computer Vision</span>
 
 </div>
 
@@ -330,8 +340,8 @@ Languages
 </div>
 
 <div class="lang">Bangla — Native</div>
-<div class="lang">English — Fluent</div>
-<div class="lang">Japanese — Conversational (JLPT N3)</div>
+<div class="lang">English — Business</div>
+<div class="lang">Japanese — JLPT N3</div>
 <div class="lang">Hindi / Urdu — Conversational</div>
 
 </div>
@@ -345,16 +355,16 @@ Languages
 <div class="card glass">
 
 <div class="card-title">
-Building Reliability for Complex Real-Time Systems
+Professional Summary
 </div>
 
 <div class="hero-text">
 
-Currently working on <span class="highlight">large-scale industrial SMT systems</span> involving RTOS-based embedded applications, simulation-driven validation, runtime debugging, and software-hardware integration testing.
+Software Development Engineer with <span class="highlight">4+ years of production C++ development experience</span> on large-scale industrial SMT manufacturing equipment software. Experienced across the complete software development lifecycle: requirements clarification, specification analysis, detailed design, implementation, unit testing, SILS validation, debugging, root-cause analysis, and system integration with middleware and hardware-related interfaces.
 
-My work focuses on understanding how systems behave under real execution conditions — analyzing timing behavior, runtime interactions, defect reproduction, and reliability issues across software and hardware layers.
+Academic research background in deep learning-based object detection and computer vision for real-time edge systems, with additional hands-on learning in Ubuntu Linux, ROS 2, and personal robotics projects.
 
-I am actively transitioning toward roles involving <span class="highlight">autonomous systems testing, V&V, and safety-critical system reliability engineering.</span>
+Seeking to apply industrial C++ development, system integration, and verification experience to <span class="highlight">autonomous driving and robotics software engineering.</span>
 
 </div>
 
@@ -363,7 +373,7 @@ I am actively transitioning toward roles involving <span class="highlight">auton
 <div class="card glass">
 
 <div class="card-title">
-Career Timeline
+Professional Experience
 </div>
 
 <div class="timeline">
@@ -371,12 +381,14 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2014 — 2018
+Jul 2022 —<br>
+Present
 </div>
 
 <div class="timeline-content">
-<strong>B.Sc. in Computer Science & Engineering</strong>
-<p>East West University — focused on algorithms, software engineering, and core computer science fundamentals.</p>
+<strong>Software Engineer — SYSystem Co., Ltd. / 3SE Embedded Systems</strong>
+<p>Nagoya, Aichi, Japan</p>
+<p>C++ application software development for industrial SMT manufacturing equipment.</p>
 </div>
 
 </div>
@@ -384,12 +396,14 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2019
+Jul 2024 —<br>
+Present
 </div>
 
 <div class="timeline-content">
-<strong>Trainee Developer — nazdaqTechnologies</strong>
-<p>Worked on Spring Boot backend systems and structured web scraping applications.</p>
+<strong>SMT Equipment Application — Software Engineer</strong>
+<p>Team of 4 | C++, TortoiseSVN, Redmine, SILS</p>
+<p>Detailed design, C++ implementation, unit-test planning, and SILS verification on an established production codebase. Defect investigation through runtime debugging, trace analysis, and root-cause analysis.</p>
 </div>
 
 </div>
@@ -397,12 +411,14 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2019 — 2020
+Sep 2022 —<br>
+Jun 2024
 </div>
 
 <div class="timeline-content">
-<strong>M.Sc. in Computer Science</strong>
-<p>American International University-Bangladesh (AIUB) — thesis on real-time grocery product detection using deep learning.</p>
+<strong>SMT Equipment Application — Software Developer</strong>
+<p>Team of 5 | C++, TortoiseSVN, Redmine, SILS</p>
+<p>Development and improvement of large-scale existing application software: requirements analysis, production module changes, deliverable reviews, and standardization of inspection item sheets.</p>
 </div>
 
 </div>
@@ -410,12 +426,14 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2021 — 2022
+Jan 2021 —<br>
+May 2022
 </div>
 
 <div class="timeline-content">
-<strong>MIS Executive — Rigs Marketing</strong>
-<p>Worked on reporting automation, operational analytics, and workflow optimization.</p>
+<strong>Management Information System Executive — Rigs Marketing</strong>
+<p>Dhaka, Bangladesh</p>
+<p>Clarified operational requirements with internal stakeholders and translated them into software-supported sales workflows, including SFA, quotation, and pricing processes.</p>
 </div>
 
 </div>
@@ -423,12 +441,40 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2022
+Jan 2019 —<br>
+Aug 2019
 </div>
 
 <div class="timeline-content">
-<strong>Japanese Language & Career Transition</strong>
-<p>Prepared for transition into Japan’s software and embedded systems industry.</p>
+<strong>Trainee Developer — nazdaqTechnologies Inc.</strong>
+<p>Dhaka, Bangladesh</p>
+<p>Assisted backend development using Spring Boot in a Linux server environment, implementing components for automated collection and processing of structured data.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card glass">
+
+<div class="card-title">
+Education
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+Sep 2019 —<br>
+Dec 2020
+</div>
+
+<div class="timeline-content">
+<strong>Master of Computer Science</strong>
+<p>American International University-Bangladesh (AIUB) — deep learning / computer vision thesis.</p>
 </div>
 
 </div>
@@ -436,12 +482,13 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2022 — Present
+May 2014 —<br>
+Oct 2018
 </div>
 
 <div class="timeline-content">
-<strong>Software Engineer — SYSystem Co., Ltd.</strong>
-<p>Embedded C/C++ industrial SMT systems involving SILS validation, runtime debugging, and integration testing in RTOS environments.</p>
+<strong>Bachelor of Computer Science and Engineering</strong>
+<p>East West University — IoT monitoring thesis.</p>
 </div>
 
 </div>
@@ -455,14 +502,18 @@ Career Timeline
 <div class="small-card glass">
 
 <div class="small-title">
-Projects
+Academic Projects
 </div>
 
 <div class="small-text">
 
-<strong>Embedded SMT System Development</strong><br><br>
+<strong>Real-Time Grocery Product Detection System</strong><br>
+Master’s Thesis, 2019 — 2020<br>
+IoT edge-computing prototype using deep learning-based object detection and computer vision for real-time product recognition.<br><br>
 
-Application-layer development, system validation, runtime debugging, SILS workflows, and integration testing for large-scale industrial systems.
+<strong>Remote Kitchen Ingredients Monitoring System</strong><br>
+Bachelor’s Thesis, 2017 — 2018<br>
+IoT system combining sensing, data communication, and smartphone-based remote monitoring.
 
 </div>
 
@@ -478,7 +529,25 @@ Publication
 
 <strong>Kitchen Grocery Items Monitoring System Based on Internet of Things</strong><br><br>
 
-International Journal of Computing and Network Technology (2019)
+Mohammad Salah Uddin; Md. Daud Ali Khan; Md. Naim Khan<br>
+International Journal of Computing and Network Technology, 7(2):47–52, May 2019<br>
+DOI: <a href="https://doi.org/10.12785/ijcnt/070202">10.12785/ijcnt/070202</a>
+
+</div>
+
+</div>
+
+<div class="small-card glass">
+
+<div class="small-title">
+Professional Development
+</div>
+
+<div class="small-text">
+
+<strong>Learn Multithreading with Modern C++</strong><br><br>
+
+Udemy, James Raynard — completed December 20, 2026
 
 </div>
 

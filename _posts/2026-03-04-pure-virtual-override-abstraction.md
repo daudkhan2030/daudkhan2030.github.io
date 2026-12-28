@@ -5,8 +5,6 @@ layout: single
 categories: 
   - engineering
 tags:
-  - distributed-systems
-  - caching
   - architecture
 ---
 

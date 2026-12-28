@@ -57,7 +57,7 @@ automation/
 
 - এখানে আমার পাইথন ইন্সটল করা আছে । এই URL পাথ হিসেবে দিবো ।
 - python —version এটা cmd তে রান করে দেখবো ।
-- যদি ভার্শন দেখায় তাহলে ওকে । নাহলে Start —> ‘edit the system environement variables’ এ যেয়ে পাথ চেঞ্জ করবো ।
+- যদি ভার্শন দেখায় তাহলে ওকে । নাহলে Start —> ‘edit the system environment variables’ এ যেয়ে পাথ চেঞ্জ করবো ।
 
 <img width="1913" height="487" alt="image" src="https://github.com/user-attachments/assets/0d220944-c48a-4287-9212-c0e6760fbc34" />
 - এভাবে উপরের মত করে অ্যাড করা লাগবে।

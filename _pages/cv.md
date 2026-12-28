@@ -174,6 +174,7 @@ body{
   font-weight:700;
   font-size:0.95rem;
   line-height:1.8;
+  white-space:nowrap;
 }
 
 .timeline-content{
@@ -381,7 +382,7 @@ Professional Experience
 <div class="timeline-item">
 
 <div class="timeline-date">
-Jul 2022 —<br>
+Jul 2022 –<br>
 Present
 </div>
 
@@ -396,7 +397,7 @@ Present
 <div class="timeline-item">
 
 <div class="timeline-date">
-Jul 2024 —<br>
+Jul 2024 –<br>
 Present
 </div>
 
@@ -411,7 +412,7 @@ Present
 <div class="timeline-item">
 
 <div class="timeline-date">
-Sep 2022 —<br>
+Sep 2022 –<br>
 Jun 2024
 </div>
 
@@ -426,7 +427,7 @@ Jun 2024
 <div class="timeline-item">
 
 <div class="timeline-date">
-Jan 2021 —<br>
+Jan 2021 –<br>
 May 2022
 </div>
 
@@ -441,7 +442,7 @@ May 2022
 <div class="timeline-item">
 
 <div class="timeline-date">
-Jan 2019 —<br>
+Jan 2019 –<br>
 Aug 2019
 </div>
 
@@ -468,7 +469,7 @@ Education
 <div class="timeline-item">
 
 <div class="timeline-date">
-Sep 2019 —<br>
+Sep 2019 –<br>
 Dec 2020
 </div>
 
@@ -482,7 +483,7 @@ Dec 2020
 <div class="timeline-item">
 
 <div class="timeline-date">
-May 2014 —<br>
+May 2014 –<br>
 Oct 2018
 </div>
 
@@ -508,11 +509,11 @@ Academic Projects
 <div class="small-text">
 
 <strong>Real-Time Grocery Product Detection System</strong><br>
-Master’s Thesis, 2019 — 2020<br>
+Master’s Thesis, 2019 – 2020<br>
 IoT edge-computing prototype using deep learning-based object detection and computer vision for real-time product recognition.<br><br>
 
 <strong>Remote Kitchen Ingredients Monitoring System</strong><br>
-Bachelor’s Thesis, 2017 — 2018<br>
+Bachelor’s Thesis, 2017 – 2018<br>
 IoT system combining sensing, data communication, and smartphone-based remote monitoring.
 
 </div>

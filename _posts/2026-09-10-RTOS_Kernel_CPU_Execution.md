@@ -98,7 +98,7 @@ CPU → Task B
 
 **Kernel কোনো hardware component নয়।**
 
-eT-Kernel-এর মতো RTOS kernel হলো software code, যা compile হয়ে target CPU-এর **machine instructions** হয়।
+RTOS kernel হলো software code, যা compile হয়ে target CPU-এর **machine instructions** হয়।
 
 তারপর CPU সেগুলো সাধারণভাবেই execute করে:
 
@@ -140,12 +140,12 @@ Exact memory arrangement অবশ্য target MCU/SoC architecture-এর উ�
 
 ---
 
-## 🏭 6. eT-Kernel ≠ Complete Machine
+## 🏭 6. RTOS Kernel ≠ Complete Machine
 
-eT-Kernel একটা **OS/RTOS foundation**।
+একটি RTOS kernel হলো **OS/RTOS foundation**।
 
 ```text
-⚙️ eT-Kernel
+⚙️ RTOS Kernel
       +
 💻 Application Software
       +
@@ -156,7 +156,7 @@ eT-Kernel একটা **OS/RTOS foundation**।
 🏭 Complete Embedded System
 ```
 
-তাই একই eT-Kernel ব্যবহার করলেই একই machine বা একই performance পাওয়া যাবে না।
+তাই একই RTOS kernel ব্যবহার করলেই একই machine বা একই performance পাওয়া যাবে না।
 
 ---
 

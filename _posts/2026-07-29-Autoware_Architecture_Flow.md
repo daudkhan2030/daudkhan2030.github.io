@@ -3,7 +3,8 @@ title: "👛👀 Autoware Architecture: Sensor থেকে Vehicle Control প�
 date: 2026-07-29
 layout: single
 categories:
-  - engineering
+  - robotics
+permalink: /engineering/2026/07/29/Autoware_Architecture_Flow.html
 ---
 Autoware শেখা শুরু করার সময় আমার সবচেয়ে বড় প্রশ্ন ছিল:
 

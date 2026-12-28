@@ -3,7 +3,8 @@ title: "👛👀 Local AI RAG System Setup (Windows) using Open WebUI + Ollama"
 date: 2026-07-28
 layout: single
 categories:
-  - engineering
+  - notes
+permalink: /engineering/2026/07/28/Local_AI_RAG.html
 ---
 # 🧠 Local AI RAG System Setup (Windows) | Open WebUI + Ollama + Qwen3
 

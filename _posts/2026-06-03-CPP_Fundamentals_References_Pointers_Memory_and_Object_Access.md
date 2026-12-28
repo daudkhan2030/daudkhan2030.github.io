@@ -3,7 +3,8 @@ title: "🌸 C++ Fundamentals: References, Pointers, Memory and Object Access"
 date: 2026-06-03
 layout: single
 categories:
-    - notes
+    - engineering
+permalink: /notes/2026/06/03/CPP_Fundamentals_References_Pointers_Memory_and_Object_Access.html
 ---
 
 ## Introduction

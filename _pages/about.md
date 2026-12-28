@@ -218,6 +218,81 @@ body{
 }
 
 /* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+  position:relative;
+}
+
+.timeline:before{
+  content:"";
+  position:absolute;
+  left:118px;
+  top:0;
+  bottom:0;
+  width:2px;
+  background:rgba(255,255,255,0.12);
+}
+
+.timeline-item{
+  display:grid;
+  grid-template-columns:90px 1fr;
+  gap:40px;
+  margin-bottom:34px;
+  position:relative;
+}
+
+.timeline-date{
+  color:#7dd3fc;
+  font-weight:700;
+  font-size:0.95rem;
+  line-height:1.8;
+  white-space:nowrap;
+}
+
+.timeline-content{
+  position:relative;
+  padding-left:14px;
+}
+
+.timeline-content:before{
+  content:"";
+  width:13px;
+  height:13px;
+  border-radius:50%;
+  background:#38bdf8;
+  position:absolute;
+  left:-25px;
+  top:7px;
+  box-shadow:0 0 16px rgba(56,189,248,0.85);
+}
+
+.timeline-content strong{
+  display:block;
+  color:white;
+  margin-bottom:8px;
+  font-size:1.05rem;
+}
+
+.timeline-content p{
+  margin:0;
+  color:#dbeafe;
+  line-height:1.8;
+}
+
+.timeline-heading{
+  color:#5cc8ff;
+  font-size:1.2rem;
+  font-weight:700;
+  margin:8px 0 22px;
+}
+
+.timeline-more{
+  color:#d7e7ff;
+}
+
+/* =========================
    MOBILE
 ========================= */
 
@@ -257,6 +332,20 @@ body{
 
   .feature-grid{
     grid-template-columns:1fr;
+  }
+
+  .timeline:before,
+  .timeline-content:before{
+    display:none;
+  }
+
+  .timeline-item{
+    grid-template-columns:1fr;
+    gap:8px;
+  }
+
+  .timeline-content{
+    padding-left:0;
   }
 
 }
@@ -339,6 +428,133 @@ I develop C++ application software for <span class="highlight">large-scale SMT (
 
 I am now applying the same approach to <span class="highlight">robotics and autonomous driving</span>, through personal ROS 2 projects on Linux and by studying Autoware.
 
+</div>
+
+</div>
+
+<div class="content-card glass">
+
+<div class="section-title">
+Career Timeline
+</div>
+
+<div class="timeline-heading">
+Work
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+Jul 2022 –<br>
+Present
+</div>
+
+<div class="timeline-content">
+<strong>Software Engineer — SYSystem Co., Ltd. / 3SE Embedded Systems</strong>
+<p>Nagoya, Aichi, Japan</p>
+<p>C++ application software development for industrial SMT manufacturing equipment.</p>
+</div>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+Jul 2024 –<br>
+Present
+</div>
+
+<div class="timeline-content">
+<strong>SMT Equipment Application — Software Engineer</strong>
+<p>Team of 4 | C++, TortoiseSVN, Redmine, SILS</p>
+</div>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+Sep 2022 –<br>
+Jun 2024
+</div>
+
+<div class="timeline-content">
+<strong>SMT Equipment Application — Software Developer</strong>
+<p>Team of 5 | C++, TortoiseSVN, Redmine, SILS</p>
+</div>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+Jan 2021 –<br>
+May 2022
+</div>
+
+<div class="timeline-content">
+<strong>Management Information System Executive — Rigs Marketing</strong>
+<p>Dhaka, Bangladesh</p>
+</div>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+Jan 2019 –<br>
+Aug 2019
+</div>
+
+<div class="timeline-content">
+<strong>Trainee Developer — nazdaqTechnologies Inc.</strong>
+<p>Dhaka, Bangladesh</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="timeline-heading">
+Education
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+Sep 2019 –<br>
+Dec 2020
+</div>
+
+<div class="timeline-content">
+<strong>Master of Computer Science</strong>
+<p>American International University-Bangladesh (AIUB) — deep learning / computer vision thesis.</p>
+</div>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-date">
+May 2014 –<br>
+Oct 2018
+</div>
+
+<div class="timeline-content">
+<strong>Bachelor of Computer Science and Engineering</strong>
+<p>East West University — IoT monitoring thesis.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="timeline-more">
+Full details are on the <a href="/cv/">Work / Experience</a> page.
 </div>
 
 </div>

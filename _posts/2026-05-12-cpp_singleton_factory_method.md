@@ -3,7 +3,8 @@ title: "🧩 C++ Notes: Static, Singleton, Factory Method & Struct Concepts"
 date: 2026-05-12
 layout: single
 categories:
-  - systems
+  - engineering
+permalink: /systems/2026/05/12/cpp_singleton_factory_method.html
 ---
 
 🔍 **C++ Design Notes from Legacy Codebase Exploration**

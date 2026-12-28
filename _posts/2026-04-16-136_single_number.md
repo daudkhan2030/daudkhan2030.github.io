@@ -3,7 +3,8 @@ title: "🌸 LeetCode Problem 136: Single Number — XOR দিয়ে Efficient 
 date: 2026-04-16
 layout: single
 categories:
-  - engineering
+  - algorithms
+permalink: /engineering/2026/04/16/136_single_number.html
 ---
 
 🔍 **LeetCode Problem: Single Number — XOR দিয়ে Efficient Solution**

@@ -280,7 +280,7 @@ Software Development Engineer<br>
 
 <div class="summary">
 
-Software Development Engineer with 4+ years of production C++ development experience on large-scale industrial manufacturing equipment software.
+Software Development Engineer with 4+ years of production C++ development and system integration experience on large-scale industrial manufacturing equipment.
 
 </div>
 
@@ -293,14 +293,14 @@ Focus Areas
 <div class="tags">
 
 <div class="tag">C++</div>
-<div class="tag">C</div>
 <div class="tag">System Integration</div>
-<div class="tag">Detailed Design</div>
-<div class="tag">Unit Testing</div>
+<div class="tag">Middleware Integration</div>
 <div class="tag">SILS</div>
 <div class="tag">Runtime Debugging</div>
-<div class="tag">Trace Analysis</div>
+<div class="tag">Log / Trace Analysis</div>
 <div class="tag">Root-Cause Analysis</div>
+<div class="tag">Detailed Design</div>
+<div class="tag">Technical Documentation</div>
 
 </div>
 
@@ -314,10 +314,10 @@ Interests
 
 <div class="tag">Autonomous Driving</div>
 <div class="tag">Robotics</div>
-<div class="tag">ROS 2 / micro-ROS</div>
 <div class="tag">Autoware</div>
+<div class="tag">ROS 2 / micro-ROS</div>
 <div class="tag">Ubuntu Linux</div>
-<div class="tag">Computer Vision</div>
+<div class="tag">Object Detection</div>
 
 </div>
 
@@ -330,14 +330,14 @@ Interests
 <div class="hero-card glass">
 
 <div class="hero-title">
-Understanding How Real-Time Systems Behave at Runtime
+Integrating C++ Software with Real Machines
 </div>
 
 <div class="hero-text">
 
-I currently work on <span class="highlight">large-scale SMT (Surface Mount Technology) systems</span>, where I develop, debug, and verify C++ application software on an established production codebase.
+I develop C++ application software for <span class="highlight">large-scale SMT (Surface Mount Technology) manufacturing equipment</span>, on an established production codebase that works closely with middleware and hardware.
 
-My work covers requirements clarification, detailed design, implementation, unit testing, SILS validation, root-cause analysis, and system integration with middleware and hardware-related interfaces.
+I am now applying the same approach to <span class="highlight">robotics and autonomous driving</span>, through personal ROS 2 projects on Linux and by studying Autoware.
 
 </div>
 
@@ -352,15 +352,15 @@ Engineering Background
 <div class="content-text">
 
 <p>
-I have 4+ years of production C++ development experience on industrial SMT manufacturing equipment software, across the complete software development lifecycle.
+For more than four years I have worked on production C++ software for industrial equipment, from requirements clarification and detailed design to implementation, simulation-based (SILS) verification, and system integration with middleware and hardware-related interfaces.
 </p>
 
 <p>
-I am used to understanding complex existing codebases, investigating system behavior, and delivering reliable software changes for precision industrial equipment.
+When something goes wrong, I follow logs and traces through a large existing codebase to find the root cause. I clarify specifications and solve system-level issues together with software, middleware, and hardware teams in Japan.
 </p>
 
 <p>
-My academic research was in deep learning-based object detection and computer vision for real-time edge systems. I am also learning Ubuntu Linux, ROS 2, and micro-ROS through personal robotics projects, and studying the Autoware open-source ecosystem.
+In my own time I work with Ubuntu Linux, ROS 2, and micro-ROS. On my <a href="/engineering/2026/09/25/Yahboom_Raspberry_Pi5_ROS_2_Robot.html">Raspberry Pi 5 robot</a> I traced the control path from the controller to the UART link and fixed a controller-node fault. I also study the <a href="/engineering/2026/07/29/Autoware_Architecture_Flow.html">Autoware architecture</a>. My master’s research was on deep learning-based object detection for real-time edge systems.
 </p>
 
 </div>
@@ -374,12 +374,12 @@ Core Engineering Areas
 </div>
 
 <ul class="feature-list">
-<li>Production C++ development and maintenance</li>
+<li>Production C++ development on large existing codebases</li>
+<li>Integration across software, middleware, and hardware interfaces</li>
+<li>Simulation-based (SILS) verification and unit testing</li>
+<li>Log and trace analysis, debugging, and root-cause analysis</li>
 <li>Requirements analysis and detailed design</li>
-<li>Unit testing and SILS verification</li>
-<li>Runtime debugging, trace analysis, and root-cause analysis</li>
-<li>Middleware and hardware-interface integration</li>
-<li>Event-driven and state-based control logic</li>
+<li>Technical documentation and standardization</li>
 </ul>
 
 </div>
@@ -391,9 +391,9 @@ Current Focus
 </div>
 
 <ul class="feature-list">
-<li>ROS 2 and micro-ROS robotics projects</li>
-<li>Autoware architecture study</li>
-<li>Ubuntu Linux development</li>
+<li>ROS 2 and micro-ROS on a physical robot</li>
+<li>Autoware architecture and open-source code</li>
+<li>Software development on Ubuntu Linux</li>
 <li>C++ multithreading and concurrency</li>
 </ul>
 
@@ -406,16 +406,16 @@ Current Focus
 <div class="content-card glass">
 
 <div class="section-title">
-Engineering Philosophy
+What I Am Looking For
 </div>
 
 <div class="content-text">
 
-I am particularly interested in roles where system reliability depends on understanding how components behave together at runtime — not only at the code level, but across the broader interaction between software, sensors, control systems, and hardware environments.
+I am interested in system integration for autonomous vehicles and robots, where software, sensors, compute hardware, and control have to work together on a physical machine.
 
-This site serves as a structured record of my engineering work and learning. I document debugging cases, testing strategies, architectural insights, and runtime behavior analysis with an emphasis on clarity, reproducibility, and long-term maintainability.
+I want to apply my industrial C++ development and system integration experience to autonomous driving and robotics software engineering.
 
-I am seeking to apply my industrial C++ development, system integration, and verification experience to autonomous driving and robotics software engineering.
+This site is a record of my engineering work and learning. I write up debugging cases, setup steps, and architecture notes so that others can follow and reuse them.
 
 </div>
 

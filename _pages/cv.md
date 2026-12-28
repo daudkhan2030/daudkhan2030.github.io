@@ -302,7 +302,7 @@ Software Development Engineer<br>
 
 <div class="summary">
 
-Software Development Engineer based in Nagoya, Japan, with 4+ years of production C++ development experience on large-scale industrial manufacturing equipment software.
+Software Development Engineer based in Nagoya, Japan, with 4+ years of production C++ development and system integration experience on large-scale industrial manufacturing equipment.
 
 </div>
 
@@ -314,23 +314,25 @@ Core Skills
 
 <span class="skill">C++</span>
 <span class="skill">C</span>
-<span class="skill">Object-Oriented Programming</span>
 <span class="skill">System Integration</span>
-<span class="skill">Unit Testing</span>
-<span class="skill">SILS</span>
-<span class="skill">Runtime Debugging</span>
-<span class="skill">Trace Analysis</span>
-<span class="skill">Root-Cause Analysis</span>
-<span class="skill">Detailed Design</span>
-<span class="skill">Ubuntu Linux</span>
+<span class="skill">Middleware Integration</span>
 <span class="skill">ROS 2</span>
 <span class="skill">micro-ROS</span>
+<span class="skill">Ubuntu Linux</span>
+<span class="skill">SILS</span>
+<span class="skill">Unit Testing</span>
+<span class="skill">Runtime Debugging</span>
+<span class="skill">Log / Trace Analysis</span>
+<span class="skill">Root-Cause Analysis</span>
+<span class="skill">Detailed Design</span>
+<span class="skill">Technical Documentation</span>
 <span class="skill">Git / GitHub</span>
-<span class="skill">TortoiseSVN</span>
-<span class="skill">Visual Studio</span>
-<span class="skill">Redmine</span>
-<span class="skill">Deep Learning</span>
+<span class="skill">Object Detection</span>
 <span class="skill">Computer Vision</span>
+<span class="skill">Deep Learning</span>
+<span class="skill">Visual Studio</span>
+<span class="skill">TortoiseSVN</span>
+<span class="skill">Redmine</span>
 
 </div>
 
@@ -361,11 +363,11 @@ Professional Summary
 
 <div class="hero-text">
 
-Software Development Engineer with <span class="highlight">4+ years of production C++ development experience</span> on large-scale industrial SMT manufacturing equipment software. Experienced across the complete software development lifecycle: requirements clarification, specification analysis, detailed design, implementation, unit testing, SILS validation, debugging, root-cause analysis, and system integration with middleware and hardware-related interfaces.
+Software Development Engineer with <span class="highlight">4+ years of production C++ development experience</span> on large-scale industrial manufacturing equipment, working where application software meets middleware and hardware. My work covers requirements clarification, detailed design, implementation, simulation-based (SILS) verification, log and trace analysis, and root-cause analysis, together with software, middleware, and hardware teams in Japan.
 
-Academic research background in deep learning-based object detection and computer vision for real-time edge systems, with additional hands-on learning in Ubuntu Linux, ROS 2, and personal robotics projects.
+Outside work, I build hands-on experience with <span class="highlight">Ubuntu Linux, ROS 2, and micro-ROS</span> through personal robotics projects, and I study the Autoware open-source ecosystem. My master’s research was on deep learning-based object detection for real-time edge systems.
 
-Seeking to apply industrial C++ development, system integration, and verification experience to <span class="highlight">autonomous driving and robotics software engineering.</span>
+I want to bring this C++ and system integration experience to <span class="highlight">autonomous driving and robotics software engineering.</span>
 
 </div>
 
@@ -404,7 +406,7 @@ Present
 <div class="timeline-content">
 <strong>SMT Equipment Application — Software Engineer</strong>
 <p>Team of 4 | C++, TortoiseSVN, Redmine, SILS</p>
-<p>Detailed design, C++ implementation, unit-test planning, and SILS verification on an established production codebase. Defect investigation through runtime debugging, trace analysis, and root-cause analysis.</p>
+<p>Detailed design, C++ implementation, unit-test planning, and SILS verification of machine control functions on an established production codebase. System integration with middleware and hardware-related interfaces. Defect investigation through runtime debugging, trace analysis, and root-cause analysis. Architecture and detailed design documentation.</p>
 </div>
 
 </div>
@@ -419,7 +421,7 @@ Jun 2024
 <div class="timeline-content">
 <strong>SMT Equipment Application — Software Developer</strong>
 <p>Team of 5 | C++, TortoiseSVN, Redmine, SILS</p>
-<p>Development and improvement of large-scale existing application software: requirements analysis, production module changes, deliverable reviews, and standardization of inspection item sheets.</p>
+<p>C++ development and improvement of large-scale existing application software: requirements analysis, production module changes, deliverable reviews, technical explanation materials, and standardization of inspection item sheets.</p>
 </div>
 
 </div>
@@ -499,6 +501,24 @@ Oct 2018
 </div>
 
 <div class="grid-2">
+
+<div class="small-card glass">
+
+<div class="small-title">
+Robotics & Autonomous Driving
+</div>
+
+<div class="small-text">
+
+<strong><a href="/engineering/2026/09/25/Yahboom_Raspberry_Pi5_ROS_2_Robot.html">Raspberry Pi 5 ROS 2 Robot</a></strong><br>
+Personal project. Traced the control path from the controller through Linux input, ROS 2 nodes, cmd_vel, the micro-ROS agent, and UART, and fixed a controller-node fault so the robot could be driven.<br><br>
+
+<strong><a href="/engineering/2026/07/29/Autoware_Architecture_Flow.html">Autoware Architecture Study</a></strong><br>
+Notes on the end-to-end flow from sensors to vehicle control.
+
+</div>
+
+</div>
 
 <div class="small-card glass">
 

@@ -1,4 +1,5 @@
 ---
+published: false
 title: "👀Understanding a Large-Scale SMT Embedded System: RTOS Tasks, State Machines, Events, and Coordinators👛👛"
 date: 2026-07-01
 layout: single

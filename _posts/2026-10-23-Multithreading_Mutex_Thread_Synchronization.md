@@ -7,7 +7,7 @@ categories:
 tags:
   - Multithread
   - Concurrency
-  - Synchronozation
+  - Synchronization
 ---
 
 # C++ Multithreading: Mutex, Condition Variables & Thread Synchronization

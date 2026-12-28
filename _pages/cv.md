@@ -397,12 +397,12 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2019 — 2021
+2019 — 2020
 </div>
 
 <div class="timeline-content">
 <strong>M.Sc. in Computer Science</strong>
-<p>American International University-Bangladesh (AIUB) with IoT-based research publication.</p>
+<p>American International University-Bangladesh (AIUB) — thesis on real-time grocery product detection using deep learning.</p>
 </div>
 
 </div>
@@ -410,7 +410,7 @@ Career Timeline
 <div class="timeline-item">
 
 <div class="timeline-date">
-2021
+2021 — 2022
 </div>
 
 <div class="timeline-content">
@@ -440,7 +440,7 @@ Career Timeline
 </div>
 
 <div class="timeline-content">
-<strong>Software Engineer — SY System Co., Ltd.</strong>
+<strong>Software Engineer — SYSystem Co., Ltd.</strong>
 <p>Embedded C/C++ industrial SMT systems involving SILS validation, runtime debugging, and integration testing in RTOS environments.</p>
 </div>
 
@@ -476,7 +476,7 @@ Publication
 
 <div class="small-text">
 
-<strong>Kitchen Grocery Items Monitoring System Based on IoT</strong><br><br>
+<strong>Kitchen Grocery Items Monitoring System Based on Internet of Things</strong><br><br>
 
 International Journal of Computing and Network Technology (2019)
 

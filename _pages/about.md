@@ -351,7 +351,7 @@ Engineering Background
 <div class="content-text">
 
 <p>
-With over 3 years of experience in embedded and system-level engineering, I have developed strong experience in system-level debugging, simulation-driven validation, integration testing, runtime analysis, and defect reproduction across complex RTOS-based systems.
+With over 4 years of experience in embedded and system-level engineering, I have developed strong experience in system-level debugging, simulation-driven validation, integration testing, runtime analysis, and defect reproduction across complex RTOS-based systems.
 </p>
 
 <p>

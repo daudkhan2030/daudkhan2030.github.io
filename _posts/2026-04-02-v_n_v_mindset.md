@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Verification and Validation (V&V) mindset"
 date: 2026-04-02
 layout: single

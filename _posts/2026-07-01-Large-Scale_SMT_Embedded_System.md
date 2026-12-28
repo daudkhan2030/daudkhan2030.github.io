@@ -1,5 +1,4 @@
 ---
-published: false
 title: "👀Understanding a Large-Scale SMT Embedded System: RTOS Tasks, State Machines, Events, and Coordinators👛👛"
 date: 2026-07-01
 layout: single
@@ -139,7 +138,7 @@ Core 3 → Task C
 অর্থাৎ সত্যিকারের simultaneous execution।
 ---
 
-# Twin Robot Configuration
+# Dual Robot Configuration
 
 একটি গুরুত্বপূর্ণ discovery:
 
@@ -160,7 +159,7 @@ CPU2 = Separate Processor Board
 অর্থাৎ:
 
 ```text
-Twin Robot
+Dual Robot
 =
 Two Independent MCU Boards
 ```
@@ -181,7 +180,7 @@ Single Robot:
 ~175 RTOS Tasks
 ```
 
-Twin Robot:
+Dual Robot:
 
 ```text
 CPU1 Board
@@ -210,21 +209,21 @@ Inter-CPU Communication
 Codebase scan অনুযায়ী:
 
 ```text
-OSCreateTask()
+CreateTask()
 ```
 
 call count:
 
 | Scope                           | Count |
 | ------------------------------- | ----: |
-| Module / ModuleClasses          |   175 |
-| Module + Base + Panel + CommHMI |  ~208 |
+| Core application modules        |   175 |
+| All modules, including HMI      |  ~208 |
 | RTOS Maximum Limit              |   400 |
 
 RTOS Configuration:
 
 ```cpp
-#define OS_TASK_KIND_MAXX (400)
+#define MAX_TASKS (400)
 ```
 
 ---
@@ -242,8 +241,8 @@ RTOS Task
 কিন্তু এই system-এ:
 
 ```text
-CState*
-CCoordinator*
+State classes
+Coordinator classes
 ```
 
 সাধারণত RTOS Task নয়।
@@ -255,7 +254,7 @@ Existing RTOS Task
 ↓
 Receives Event
 ↓
-Calls Active()
+Calls State Handler
 ↓
 State Machine Executes
 ```
@@ -269,15 +268,15 @@ Flow:
 ```text
 Sensor Detects Error
 ↓
-EMG Watching Task
+Emergency Monitoring Task
 ↓
-OSSendEvent(EVENT_ALARM_STOP)
+SendEvent(ALARM_STOP)
 ↓
 State Machine Task Receives Event
 ↓
 Trigger Assigned
 ↓
-CStaAlarmStoping::Active()
+Alarm Stop State Handler
 ↓
 Machine Stops
 ```
@@ -322,13 +321,13 @@ Codebase analysis:
 Event count:
 
 ```text
-~2,888 EVENT_* definitions
+~2,888 event definitions
 ```
 
 Maximum supported:
 
 ```cpp
-OS_EVENT_ID_MAX = 16384
+MAX_EVENT_ID = 16384
 ```
 
 এই system-এর communication backbone মূলত Event Architecture।
@@ -348,11 +347,11 @@ Event
 উদাহরণ:
 
 ```text
-TraceID.h Object No
+Trace Object ID
 ↓
-TRIGGER_*
+Trigger ID
 ↓
-EVENT_*
+Event ID
 ```
 
 এই তিনটি layer অনুসরণ করলে বেশিরভাগ runtime behavior trace করা যায়।
@@ -362,22 +361,22 @@ EVENT_*
 # Conceptual State Hierarchy
 
 ```text
-CStateMachine
+State Machine
 │
-├── CStateAutopilot
-├── CStateWorking
-├── CStateWaitingBoard
+├── Automatic Operation
+├── Working
+├── Waiting
 │
-├── CStateAbnormalMonitoring
+├── Error Monitoring
 │     │
-│     └── CStateAbnormalStop
+│     └── Error Stop
 │            │
-│            ├── CStateAlarmStop
-│            ├── CStateMotionStop
-│            ├── CStateHandPoweredEmergencyStop
+│            ├── Alarm Stop
+│            ├── Motion Stop
+│            ├── Emergency Stop
 │            └── ...
 │
-└── CStateAbnormalRemoveControler
+└── Error Recovery
 ```
 
 ---

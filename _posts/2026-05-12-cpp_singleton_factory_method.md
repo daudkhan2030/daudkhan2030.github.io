@@ -36,27 +36,21 @@ Recently while exploring a legacy C++/SMT machine codebase, I tried to simplify 
 ## ✅ C++ Struct
 
 ```cpp
-struct T_ROW_AVL_DATA
+struct PartInfo
 {
-    SHORT shFeederIndex;
-    SHORT shSlotNo;
-    SHORT shSubSlotNo;
-    CHAR  szTrayPos[TRAY_POS_LEN];
-    CHAR  szAVLName[PROG_AVLNAME_AREA];
+    int  feederNumber;
+    int  slotNumber;
+    char partName[NAME_LENGTH];
 };
 ```
 ```cpp
 ✅ C Struct
 typedef struct
 {
-    CHAR  szFeedPitch[FEED_PITCH_LEN];
-    CHAR  szTapeWidth[TAPE_WIDTH_LEN];
-    SHORT shTrayColQty;
-    SHORT shTrayRowQty;
-    SHORT shPartDirection;
-    CHAR  szDeviceComment[PROG_BARCODELABEL_AREA];
-    CHAR  szPartComment[PROG_PARTCOMMENT_AREA];
-} T_FEEDERSETUP_DATA;
+    int  trayRows;
+    int  trayColumns;
+    char comment[COMMENT_LENGTH];
+} FeederSettings;
 ```
 ```
 🧠 Important Shortcut

@@ -65,6 +65,7 @@ body{
   min-width:280px;
   box-sizing:border-box;
   overflow:visible;
+  height:auto;
 }
 
 .name{
@@ -269,17 +270,17 @@ body{
 <div class="sidebar glass">
 
 <div class="name">
-MD Daud Ali Khan
+Khan Md Daud Ali
 </div>
 
 <div class="role">
-Embedded Systems &<br>
-Validation Engineer
+Software Development Engineer<br>
+(C++ / Robotics System Integration)
 </div>
 
 <div class="summary">
 
-Embedded Systems Engineer focused on system validation, simulation-driven debugging, and reliability analysis for complex real-time industrial systems.
+Software Development Engineer with 4+ years of production C++ development experience on large-scale industrial manufacturing equipment software.
 
 </div>
 
@@ -291,16 +292,15 @@ Focus Areas
 
 <div class="tags">
 
-<div class="tag">RTOS</div>
-<div class="tag">C/C++</div>
+<div class="tag">C++</div>
+<div class="tag">C</div>
+<div class="tag">System Integration</div>
+<div class="tag">Detailed Design</div>
+<div class="tag">Unit Testing</div>
 <div class="tag">SILS</div>
-<div class="tag">System Validation</div>
-<div class="tag">Runtime Analysis</div>
-<div class="tag">Integration Testing</div>
-<div class="tag">Debugging</div>
-<div class="tag">Embedded Systems</div>
-<div class="tag">V&V</div>
-<div class="tag">Real-Time Systems</div>
+<div class="tag">Runtime Debugging</div>
+<div class="tag">Trace Analysis</div>
+<div class="tag">Root-Cause Analysis</div>
 
 </div>
 
@@ -312,11 +312,12 @@ Interests
 
 <div class="tags">
 
-<div class="tag">Autonomous Systems</div>
-<div class="tag">Safety-Critical Systems</div>
-<div class="tag">Simulation Testing</div>
-<div class="tag">System Reliability</div>
-<div class="tag">Cyber-Physical Systems</div>
+<div class="tag">Autonomous Driving</div>
+<div class="tag">Robotics</div>
+<div class="tag">ROS 2 / micro-ROS</div>
+<div class="tag">Autoware</div>
+<div class="tag">Ubuntu Linux</div>
+<div class="tag">Computer Vision</div>
 
 </div>
 
@@ -334,9 +335,9 @@ Understanding How Real-Time Systems Behave at Runtime
 
 <div class="hero-text">
 
-I currently work on <span class="highlight">large-scale SMT (Surface Mount Technology) systems</span>, where I contribute to validating and troubleshooting C/C++ based applications operating in real-time and hardware-integrated environments.
+I currently work on <span class="highlight">large-scale SMT (Surface Mount Technology) systems</span>, where I develop, debug, and verify C++ application software on an established production codebase.
 
-My work involves investigating system behavior across software, middleware, motion-control, and hardware interaction layers using simulation-based workflows and structured debugging approaches.
+My work covers requirements clarification, detailed design, implementation, unit testing, SILS validation, root-cause analysis, and system integration with middleware and hardware-related interfaces.
 
 </div>
 
@@ -351,15 +352,15 @@ Engineering Background
 <div class="content-text">
 
 <p>
-With over 4 years of experience in embedded and system-level engineering, I have developed strong experience in system-level debugging, simulation-driven validation, integration testing, runtime analysis, and defect reproduction across complex RTOS-based systems.
+I have 4+ years of production C++ development experience on industrial SMT manufacturing equipment software, across the complete software development lifecycle.
 </p>
 
 <p>
-My current role has given me practical exposure to the kinds of reliability and verification challenges found in complex cyber-physical systems — particularly where software behavior must remain stable under tightly coordinated hardware interactions and real-time constraints.
+I am used to understanding complex existing codebases, investigating system behavior, and delivering reliable software changes for precision industrial equipment.
 </p>
 
 <p>
-While my background comes from industrial automation systems, I am increasingly focused on applying these foundations toward autonomous and intelligent systems testing, especially in areas involving simulation-based validation, safety-critical behavior analysis, software and hardware integration testing, and large-scale embedded system reliability.
+My academic research was in deep learning-based object detection and computer vision for real-time edge systems. I am also learning Ubuntu Linux, ROS 2, and micro-ROS through personal robotics projects, and studying the Autoware open-source ecosystem.
 </p>
 
 </div>
@@ -373,12 +374,12 @@ Core Engineering Areas
 </div>
 
 <ul class="feature-list">
-<li>System-level debugging and root cause analysis</li>
-<li>Validation and verification of real-time software behavior</li>
-<li>Simulation-driven testing and defect reproduction</li>
-<li>Integration testing across software and hardware components</li>
-<li>Runtime behavior and timing analysis</li>
-<li>Large-scale C/C++ embedded systems</li>
+<li>Production C++ development and maintenance</li>
+<li>Requirements analysis and detailed design</li>
+<li>Unit testing and SILS verification</li>
+<li>Runtime debugging, trace analysis, and root-cause analysis</li>
+<li>Middleware and hardware-interface integration</li>
+<li>Event-driven and state-based control logic</li>
 </ul>
 
 </div>
@@ -390,12 +391,10 @@ Current Focus
 </div>
 
 <ul class="feature-list">
-<li>Autonomous systems validation</li>
-<li>Safety-critical system testing</li>
-<li>Simulation-based verification workflows</li>
-<li>Real-time system reliability engineering</li>
-<li>Embedded software architecture analysis</li>
-<li>Software-hardware interaction testing</li>
+<li>ROS 2 and micro-ROS robotics projects</li>
+<li>Autoware architecture study</li>
+<li>Ubuntu Linux development</li>
+<li>C++ multithreading and concurrency</li>
 </ul>
 
 </div>
@@ -416,7 +415,7 @@ I am particularly interested in roles where system reliability depends on unders
 
 This site serves as a structured record of my engineering work and learning. I document debugging cases, testing strategies, architectural insights, and runtime behavior analysis with an emphasis on clarity, reproducibility, and long-term maintainability.
 
-I am actively exploring opportunities in autonomous systems validation and testing, where I can build on my experience in real-time system analysis, simulation-driven debugging, and complex system verification within safety-critical environments.
+I am seeking to apply my industrial C++ development, system integration, and verification experience to autonomous driving and robotics software engineering.
 
 </div>
 

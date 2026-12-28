@@ -46,10 +46,10 @@ Inter-Module Communication
 
 ```text
 MCU Family:
-Renesas SH-4A
+32-bit MCU
 
 RTOS:
-ITRON 4.0 / PrKERNEL
+ITRON-based RTOS
 
 Execution Model:
 Preemptive RTOS
@@ -178,7 +178,7 @@ Single Robot:
 ↓
 1 Core
 ↓
-~175 RTOS Tasks
+100+ RTOS Tasks
 ```
 
 Dual Robot:
@@ -186,11 +186,11 @@ Dual Robot:
 ```text
 CPU1 Board
 ↓
-~175 Tasks
+100+ Tasks
 
 CPU2 Board
 ↓
-~175 Tasks
+100+ Tasks
 ```
 
 Communication হয়:
@@ -217,14 +217,14 @@ call count:
 
 | Scope                           | Count |
 | ------------------------------- | ----: |
-| Core application modules        |   175 |
-| All modules, including HMI      |  ~208 |
-| RTOS Maximum Limit              |   400 |
+| Core application modules        | শতাধিক |
+| All modules, including HMI      | আরও কিছু বেশি |
+| RTOS Maximum Limit              | config-এ নির্দিষ্ট করা |
 
 RTOS Configuration:
 
 ```cpp
-#define MAX_TASKS (400)
+#define MAX_TASKS (N)   // N: project অনুযায়ী ঠিক করা হয়
 ```
 
 ---
@@ -290,11 +290,11 @@ Codebase analysis:
 
 | Item                         |  Count |
 | ---------------------------- | -----: |
-| Trigger IDs                  |    176 |
-| Event IDs                    | ~2,888 |
-| State Classes                |    118 |
-| State Implementations        |    285 |
-| Manufacturing Trigger States |     95 |
+| Trigger IDs                  | শতাধিক |
+| Event IDs                    | কয়েক হাজার |
+| State Classes                | শতাধিক |
+| State Implementations        | কয়েক শ |
+| Manufacturing Trigger States | প্রায় এক শ |
 
 ---
 
@@ -302,9 +302,9 @@ Codebase analysis:
 
 | Item                        | Count |
 | --------------------------- | ----: |
-| Coordinator Classes         |   834 |
-| Coordinator Base Classes    |    48 |
-| Coordinator Implementations | 1,129 |
+| Coordinator Classes         | কয়েক শ |
+| Coordinator Base Classes    | কয়েক ডজন |
+| Coordinator Implementations | হাজারের কাছাকাছি |
 
 ---
 
@@ -312,8 +312,8 @@ Codebase analysis:
 
 | Item           | Count |
 | -------------- | ----: |
-| Unit Headers   |   582 |
-| Unit CPP Files |   818 |
+| Unit Headers   | কয়েক শ |
+| Unit CPP Files | কয়েক শ |
 
 ---
 
@@ -322,13 +322,13 @@ Codebase analysis:
 Event count:
 
 ```text
-~2,888 event definitions
+Thousands of event definitions
 ```
 
 Maximum supported:
 
 ```cpp
-MAX_EVENT_ID = 16384
+MAX_EVENT_ID = N;   // বর্তমান event সংখ্যার চেয়ে অনেক বেশি রাখা হয়
 ```
 
 এই system-এর communication backbone মূলত Event Architecture।
@@ -402,15 +402,15 @@ Complexity
 Real complexity comes from:
 
 ```text
-175 RTOS Tasks
+100+ RTOS Tasks
 +
-176 Triggers
+100+ Triggers
 +
-2888 Events
+Thousands of Events
 +
-118 State Classes
+100+ State Classes
 +
-834 Coordinators
+Hundreds of Coordinators
 +
 Inter-CPU Communication
 ```

@@ -176,7 +176,7 @@ Win + R → %temp%
 👉 Project root folder-এ রাখতে হবে
 
 ```
-C:\dev\NXT_Copy\.cursorignore
+C:\dev\MyProject\.cursorignore
 ```
 
 ---

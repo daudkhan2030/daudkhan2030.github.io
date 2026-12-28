@@ -6,12 +6,16 @@ author_profile: true
 ---
 
 Posts are focused on:
-- C++ systems development
-- Embedded / industrial systems
-- Performance-critical architecture
+- C++ software development
+- ROS 2, robotics, and Autoware
+- Embedded and industrial systems
 
 ## What I Do
-Building scalable and reliable systems with a focus on efficiency and maintainability.
+Developing, integrating, and debugging C++ software for industrial equipment, and working toward autonomous driving and robotics with Linux, ROS 2, and Autoware.
+
+## Featured
+- [Raspberry Pi 5 ROS 2 Robot](/engineering/2026/09/25/Yahboom_Raspberry_Pi5_ROS_2_Robot.html)
+- [Autoware Architecture: Sensor to Vehicle Control](/engineering/2026/07/29/Autoware_Architecture_Flow.html)
 
 ## Explore
 - [Work / Experience](/cv/)

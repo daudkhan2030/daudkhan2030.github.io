@@ -10,7 +10,7 @@ Posts are focused on:
 - Embedded / industrial systems
 - Performance-critical architecture
 
-## What To Do
+## What I Do
 Building scalable and reliable systems with a focus on efficiency and maintainability.
 
 ## Explore
